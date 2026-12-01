@@ -1,0 +1,29 @@
+[
+  {
+    "label": "CMake: Run Debug",
+    "command": "/bin/sh",
+    "args": [
+      "/Users/ajinkya/.config/zed/bin/cmake-preset",
+      "debug",
+      "./build/debug/simple_c_01"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "allow_concurrent_runs": false,
+    "use_new_terminal": false
+  },
+  {
+    "label": "CMake: Run Release",
+    "command": "/bin/sh",
+    "args": [
+      "/Users/ajinkya/.config/zed/bin/cmake-preset",
+      "release",
+      "./build/release/simple_c_01"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "allow_concurrent_runs": false,
+    "use_new_terminal": false
+  }
+]
+

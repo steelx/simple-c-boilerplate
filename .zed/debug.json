@@ -1,0 +1,21 @@
+[
+  {
+    "label": "CMake: Debug simple_c_01",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "CMake: Build Debug",
+    "program": "$ZED_WORKTREE_ROOT/build/debug/simple_c_01",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stopOnEntry": false
+  },
+  {
+    "label": "CMake: Release simple_c_01",
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "build": "CMake: Build Release",
+    "program": "$ZED_WORKTREE_ROOT/build/release/simple_c_01",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "stopOnEntry": false
+  }
+]
+
